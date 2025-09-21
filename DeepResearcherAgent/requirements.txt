@@ -1,0 +1,9 @@
+faiss-cpu
+chromadb
+sentence-transformers
+transformers
+torch
+langchain
+streamlit
+PyPDF2
+reportlab
